@@ -1,0 +1,100 @@
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>AZ-400 Practice — CyberSolutions</title>
+      <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+      <nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">CyberSolutions<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="courses.html">Training</a></li>
+      <li><a href="contact.html" class="cta">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+  </div>
+</nav>
+
+      <main>
+      <div class="container">
+          <section class="section">
+      <h2>AZ-400 Practice — Practice Test</h2>
+      <p class="small">Official exam: 40-60 questions — 150 minutes. This practice simulates the official exam.</p>
+      <div class="card small"><strong>Timer:</strong> <span id="exam-timer">--:--</span></div>\n<form class="quiz">
+        <div class="q" data-answer="a">
+  <h5>Q1. In Azure DevOps pipelines, you want to store secrets securely. Which service should you use?</h5>
+  <label class="choice"><input type="radio" name="q1" value="a"> Azure Key Vault</label><label class="choice"><input type="radio" name="q1" value="b"> Blob Storage</label><label class="choice"><input type="radio" name="q1" value="c"> App Service Settings</label><label class="choice"><input type="radio" name="q1" value="d"> Azure Monitor</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q2. Which IaC tool is native to Azure for declarative resource management?</h5>
+  <label class="choice"><input type="radio" name="q2" value="a"> ARM templates</label><label class="choice"><input type="radio" name="q2" value="b"> CloudFormation</label><label class="choice"><input type="radio" name="q2" value="c"> Cloud Deployment Manager</label><label class="choice"><input type="radio" name="q2" value="d"> Terraform only</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q3. You need to run infrastructure tests as part of CI. Best place to run them is:</h5>
+  <label class="choice"><input type="radio" name="q3" value="a"> In the CI pipeline agents</label><label class="choice"><input type="radio" name="q3" value="b"> In production</label><label class="choice"><input type="radio" name="q3" value="c"> On user laptops</label><label class="choice"><input type="radio" name="q3" value="d"> In a legacy datacenter only</label>
+</div>
+<div class="q" data-answer="b">
+  <h5>Q4. Which practice improves security of pipelines?</h5>
+  <label class="choice"><input type="radio" name="q4" value="a"> Storing credentials in code</label><label class="choice"><input type="radio" name="q4" value="b"> Use service connections and Key Vault</label><label class="choice"><input type="radio" name="q4" value="c"> Disable MFA</label><label class="choice"><input type="radio" name="q4" value="d"> Open network access to agents</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q5. Which Azure service helps manage policies and enforce governance?</h5>
+  <label class="choice"><input type="radio" name="q5" value="a"> Azure Policy</label><label class="choice"><input type="radio" name="q5" value="b"> Azure Monitor</label><label class="choice"><input type="radio" name="q5" value="c"> Azure DNS</label><label class="choice"><input type="radio" name="q5" value="d"> Azure DevTest Labs</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q6. To reduce secrets exposure in logs, you should:</h5>
+  <label class="choice"><input type="radio" name="q6" value="a"> Enable log scrubbing and mask secrets</label><label class="choice"><input type="radio" name="q6" value="b"> Print secrets to console</label><label class="choice"><input type="radio" name="q6" value="c"> Store in code comments</label><label class="choice"><input type="radio" name="q6" value="d"> Disable logging entirely</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q7. Which of these helps with container security scanning?</h5>
+  <label class="choice"><input type="radio" name="q7" value="a"> Azure Container Registry Tasks</label><label class="choice"><input type="radio" name="q7" value="b"> Azure Boards</label><label class="choice"><input type="radio" name="q7" value="c"> Azure DNS</label><label class="choice"><input type="radio" name="q7" value="d"> Azure AD B2C</label>
+</div>
+<div class="q" data-answer="a">
+  <h5>Q8. For blue/green deployments in Azure, which service helps with traffic routing?</h5>
+  <label class="choice"><input type="radio" name="q8" value="a"> Traffic Manager / Front Door</label><label class="choice"><input type="radio" name="q8" value="b"> Blob Storage</label><label class="choice"><input type="radio" name="q8" value="c"> Azure Files</label><label class="choice"><input type="radio" name="q8" value="d"> Event Grid</label>
+</div>
+
+        <div style="margin-top:12px">
+          <button class="btn btn-primary" type="submit">Submit Answers</button>
+        </div>
+        <div class="results"></div>
+      </form>\n<script>window.addEventListener("DOMContentLoaded", function(){ startExamTimer("exam-timer", 150*60); });</script>
+    </section>
+
+      </div>
+      </main>
+      <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>CyberSolutions</h4>
+      <p>Cloud &amp; Cyber Security solutions — secure, compliant, resilient.</p>
+      <p><a href="https://www.linkedin.com/in/waqarasgharali" target="_blank">LinkedIn</a></p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Penetration Testing</li>
+        <li>Cloud Security Hardening</li>
+        <li>Incident Response</li>
+        <li>Training &amp; Practice Tests</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:contact@cybersolutions.top">contact@cybersolutions.top</a></p>
+      <p>Domain: cybersolutions.top</p>
+    </div>
+  </div>
+  <div class="container"><small>© 2025 CyberSolutions. All rights reserved.</small></div>
+</footer>
+
+      <script src="assets/js/main.js"></script>
+    </body>
+    </html>

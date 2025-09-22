@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Purchase - CyberSolutions</title><link rel="stylesheet" href="assets/css/style.css" /></head>
+<body>
+<nav class="nav"><div class="container nav-inner"><a href="index.html" class="brand">CyberSolutions<span class="dot">.</span></a><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="courses.html">Training</a></li></ul></div></nav>
+<main><div class="container section">
+  <h2>Purchase Full-Length Practice Tests</h2>
+  <p class="small">We currently accept <strong>Visa</strong> and <strong>Mastercard</strong> only. This page shows a placeholder integration example — a real payment gateway (Stripe) requires a server-side component.</p>
+  <div class="card">
+    <h4>Full Practice Test Bundle</h4>
+    <p class="small">Includes full-length practice exams for AWS SAA-C03, AZ-400, and GCP PCA.</p>
+    <p class="small"><strong>Price:</strong> $49 (one-time)</p>
+    <form id="checkout-form">
+      <label>Card brand detected: <span id="card-brand">unknown</span></label>
+      <div style="margin-top:12px">
+        <button class="btn btn-primary" id="pay-btn" disabled>Pay $49</button>
+      </div>
+    </form>
+    <p class="small">Note: This is a demo. To go live, follow README instructions and create server endpoint to handle PaymentIntents. Client-side code can check brand and only enable Pay when brand is Visa/Mastercard.</p>
+  </div>
+</div></main>
+<footer class="site-footer"><div class="container"><small>© 2025 CyberSolutions</small></div></footer>
+<script src="assets/js/main.js"></script>
+<script>
+  // Demo: simulate brand detection and enable pay only for visa/mastercard
+  var brands = ['visa','mastercard','amex','discover'];
+  var detected = brands[Math.floor(Math.random()*brands.length)];
+  document.getElementById('card-brand').textContent = detected;
+  if(detected==='visa' || detected==='mastercard'){ document.getElementById('pay-btn').disabled=false; }
+</script>
+</body></html>
